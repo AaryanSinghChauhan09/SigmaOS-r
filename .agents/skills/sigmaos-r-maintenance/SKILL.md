@@ -1,6 +1,6 @@
 ---
 name: sigmaos-r-maintenance
-description: Maintain SigmaOS-r (component): R language support component for SigmaOS
+description: "Maintain SigmaOS-r (component): R language support component for SigmaOS"
 ---
 
 # SigmaOS-r Maintenance & Parity Skill
