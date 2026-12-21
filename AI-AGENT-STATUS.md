@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-r
 - **Description:** R language support component for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~637 LOC
+- **Implementation:** Rust — 2 source file(s), ~637 LOC + 1 shell script(s), ~76 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs(readme): fix broken relative See Also links to GitHub URLs (2026-12-20)
