@@ -1,6 +1,6 @@
 # SigmaOS-r Component Wiki
 
-R language support component for SigmaOS
+R package management: DESCRIPTION parsing, library layout,
 
 ## Overview
 
