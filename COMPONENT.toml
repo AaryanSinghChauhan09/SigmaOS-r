@@ -2,7 +2,7 @@
 name = "SigmaOS-r"
 kind = "component"
 version = "0.1.0"
-description = "R language support component for SigmaOS"
+description = "R package management: DESCRIPTION parsing, library layout,"
 
 [maturity]
 status = "implemented"
