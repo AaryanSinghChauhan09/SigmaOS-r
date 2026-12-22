@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** R language support component for SigmaOS
+- **Description:** R package management: DESCRIPTION parsing, library layout,
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-r` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
