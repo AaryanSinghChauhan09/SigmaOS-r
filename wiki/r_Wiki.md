@@ -6,7 +6,7 @@ R package management: DESCRIPTION parsing, library layout,
 
 SigmaOS-r is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-r`
 
 **Depends on:** (none)
 

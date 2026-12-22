@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "R package management: DESCRIPTION parsing, library layout,"
 
+[contract]
+provides = ["sigmaos-r"]
+depends_on = []
+
 [maturity]
 status = "implemented"
