@@ -1,30 +1,40 @@
 # SigmaOS-r
 
-SigmaOS R language support component for data science workflows.
+> R package management — DESCRIPTION parsing, library layout, dependency queries
 
-## Features
+Manages R packages for SigmaOS: parses `DESCRIPTION` files, lays out the R
+library tree (`.libPaths()` equivalent), and answers dependency/install
+queries.
 
-- R toolchain management
-- CRAN mirror configuration
-- R library path management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-r`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-r <check|deps|describe|imports|installed|satisfies|version|linkingto> [pkg]
+sigmaos-r --lib <path> --yes
+sigmaos-r --help
+```
+
+Covers the Debian `r-cran-*`-style workflows: dependency resolution,
+`Depends`/`Imports`/`LinkingTo` field evaluation, installed-package
+listing, and version satisfaction checks.
 
 ## See Also
 
-Related SigmaOS **Data Science** repositories:
-
-- [SigmaOS-python](https://github.com/AaryanSinghChauhan09/SigmaOS-python) — Python toolchain
-- [SigmaOS-julia](https://github.com/AaryanSinghChauhan09/SigmaOS-julia) — Julia toolchain
-- [SigmaOS-pandas](https://github.com/AaryanSinghChauhan09/SigmaOS-pandas) — Pandas integration
+- [SigmaOS-python](https://github.com/AaryanSinghChauhan09/SigmaOS-python)
+- [SigmaOS-runtimes](https://github.com/AaryanSinghChauhan09/SigmaOS-runtimes)
