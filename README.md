@@ -37,4 +37,4 @@ listing, and version satisfaction checks.
 ## See Also
 
 - [SigmaOS-python](https://github.com/AaryanSinghChauhan09/SigmaOS-python)
-- [SigmaOS-runtimes](https://github.com/AaryanSinghChauhan09/SigmaOS-runtimes)
+- [SigmaOS-python](https://github.com/AaryanSinghChauhan09/SigmaOS-python)
